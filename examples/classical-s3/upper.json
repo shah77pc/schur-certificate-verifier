@@ -1,0 +1,349 @@
+{
+  "n": 14,
+  "u": 3,
+  "cuts": [
+    {
+      "summands": [
+        1,
+        1
+      ],
+      "target": 2
+    },
+    {
+      "summands": [
+        1,
+        2
+      ],
+      "target": 3
+    },
+    {
+      "summands": [
+        1,
+        3
+      ],
+      "target": 4
+    },
+    {
+      "summands": [
+        2,
+        2
+      ],
+      "target": 4
+    },
+    {
+      "summands": [
+        1,
+        4
+      ],
+      "target": 5
+    },
+    {
+      "summands": [
+        2,
+        3
+      ],
+      "target": 5
+    },
+    {
+      "summands": [
+        1,
+        5
+      ],
+      "target": 6
+    },
+    {
+      "summands": [
+        2,
+        4
+      ],
+      "target": 6
+    },
+    {
+      "summands": [
+        3,
+        3
+      ],
+      "target": 6
+    },
+    {
+      "summands": [
+        1,
+        6
+      ],
+      "target": 7
+    },
+    {
+      "summands": [
+        2,
+        5
+      ],
+      "target": 7
+    },
+    {
+      "summands": [
+        3,
+        4
+      ],
+      "target": 7
+    },
+    {
+      "summands": [
+        1,
+        7
+      ],
+      "target": 8
+    },
+    {
+      "summands": [
+        2,
+        6
+      ],
+      "target": 8
+    },
+    {
+      "summands": [
+        3,
+        5
+      ],
+      "target": 8
+    },
+    {
+      "summands": [
+        4,
+        4
+      ],
+      "target": 8
+    },
+    {
+      "summands": [
+        1,
+        8
+      ],
+      "target": 9
+    },
+    {
+      "summands": [
+        2,
+        7
+      ],
+      "target": 9
+    },
+    {
+      "summands": [
+        3,
+        6
+      ],
+      "target": 9
+    },
+    {
+      "summands": [
+        4,
+        5
+      ],
+      "target": 9
+    },
+    {
+      "summands": [
+        1,
+        9
+      ],
+      "target": 10
+    },
+    {
+      "summands": [
+        2,
+        8
+      ],
+      "target": 10
+    },
+    {
+      "summands": [
+        3,
+        7
+      ],
+      "target": 10
+    },
+    {
+      "summands": [
+        4,
+        6
+      ],
+      "target": 10
+    },
+    {
+      "summands": [
+        5,
+        5
+      ],
+      "target": 10
+    },
+    {
+      "summands": [
+        1,
+        10
+      ],
+      "target": 11
+    },
+    {
+      "summands": [
+        2,
+        9
+      ],
+      "target": 11
+    },
+    {
+      "summands": [
+        3,
+        8
+      ],
+      "target": 11
+    },
+    {
+      "summands": [
+        4,
+        7
+      ],
+      "target": 11
+    },
+    {
+      "summands": [
+        5,
+        6
+      ],
+      "target": 11
+    },
+    {
+      "summands": [
+        1,
+        11
+      ],
+      "target": 12
+    },
+    {
+      "summands": [
+        2,
+        10
+      ],
+      "target": 12
+    },
+    {
+      "summands": [
+        3,
+        9
+      ],
+      "target": 12
+    },
+    {
+      "summands": [
+        4,
+        8
+      ],
+      "target": 12
+    },
+    {
+      "summands": [
+        5,
+        7
+      ],
+      "target": 12
+    },
+    {
+      "summands": [
+        6,
+        6
+      ],
+      "target": 12
+    },
+    {
+      "summands": [
+        1,
+        12
+      ],
+      "target": 13
+    },
+    {
+      "summands": [
+        2,
+        11
+      ],
+      "target": 13
+    },
+    {
+      "summands": [
+        3,
+        10
+      ],
+      "target": 13
+    },
+    {
+      "summands": [
+        4,
+        9
+      ],
+      "target": 13
+    },
+    {
+      "summands": [
+        5,
+        8
+      ],
+      "target": 13
+    },
+    {
+      "summands": [
+        6,
+        7
+      ],
+      "target": 13
+    },
+    {
+      "summands": [
+        1,
+        13
+      ],
+      "target": 14
+    },
+    {
+      "summands": [
+        2,
+        12
+      ],
+      "target": 14
+    },
+    {
+      "summands": [
+        3,
+        11
+      ],
+      "target": 14
+    },
+    {
+      "summands": [
+        4,
+        10
+      ],
+      "target": 14
+    },
+    {
+      "summands": [
+        5,
+        9
+      ],
+      "target": 14
+    },
+    {
+      "summands": [
+        6,
+        8
+      ],
+      "target": 14
+    },
+    {
+      "summands": [
+        7,
+        7
+      ],
+      "target": 14
+    }
+  ]
+}

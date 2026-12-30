@@ -1,0 +1,18 @@
+{
+  "threshold": 14,
+  "parameters": [
+    3,
+    3,
+    3
+  ],
+  "verified_coloring": "0110222220110",
+  "cnf_clauses": 217,
+  "verified_proof_additions": 179,
+  "verified_sum_cuts": 49,
+  "sha256": {
+    "upper.json": "b741689c523922e02761d0801748b167664c09aeee7c869cb2e29fd16fcfffb0",
+    "lower.json": "8e727ae8313ed046b001d6e66f6b9fa02c776cbd9ffbf65dd73000a3c007d7e5",
+    "upper.cnf": "261d4f6b3ea8c4902c3d50abedc1f541bed1ee5f8ae2be210d020bb93da17a76",
+    "upper.drup": "ab27e52edad92dbbdc9c36759d9122acd5841e6ea0bd17128fc8a9b9626a8814"
+  }
+}
